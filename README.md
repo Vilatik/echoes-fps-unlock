@@ -4,6 +4,9 @@
 
 Unofficial frame pacing patch for EVE Echoes on Android ARM64. It lets the engine render extra frames between logic updates. With a 30 Hz logic target and a 120 Hz display, the engine can render four frames per logic step.
 
+> [!WARNING]
+> **Risk of account suspension or permanent ban.** This patch modifies the EVE Echoes game client. Using a modified client may violate the game’s rules and lead to a temporary suspension or permanent ban, even if you only use it to increase FPS.
+
 ## Compatibility
 
 Only the unmodified single APK for **1.9.197 (287)** is supported. Supply your own copy. Check its SHA-256 with `Get-FileHash "C:\input\stock.apk"` in PowerShell. The expected value is
